@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1c1c3c, #0f0f2b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.chat-card {
+  width: 1000px;
+  height: 85vh;
+  background: #1f1f3d;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #6a5acd, #7b68ee);
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #2b1b4b;
+  padding: 5px;
+}
+
+.subject-select {
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  color: black;
+}
+
+.chat-window {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.user {
+  background: #7b68ee;
+  color: white;
+  margin-left: auto;
+}
+
+.bot {
+  background: #2e2e5e;
+  color: white;
+}
+
+.input-area {
+  display: flex;
+  padding: 15px;
+  background: #181836;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  background: #2e2e5e;
+  color: white;
+}
+
+.input-area button {
+  background: linear-gradient(135deg, #7b68ee, #6a5acd);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-area button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
